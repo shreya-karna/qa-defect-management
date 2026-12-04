@@ -24,6 +24,10 @@ Only BUG-001 is represented as an observed issue. BUG-002 and BUG-003 are sample
 
 The workbook currently contains three records marked Open. These are portfolio examples, not a live project defect queue.
 
+## Workbook checks
+
+GitHub Actions checks that each workbook can be opened and contains populated worksheets. This is a structural integrity check, not an independent verification of the defect data or metric calculations.
+
 ## What a useful defect report should contain
 
 Each report should include:
